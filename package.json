@@ -1,0 +1,42 @@
+{
+  "name": "samlibs-generate-password",
+  "version": "1.0.0",
+  "description": "A lightweight, fast, and optimized password generator library",
+  "main": "index.js",
+  "module": "index.mjs",
+  "types": "index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./index.mjs",
+      "require": "./index.js",
+      "types": "./index.d.ts"
+    }
+  },
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "password",
+    "generator",
+    "random",
+    "security",
+    "lightweight",
+    "fast",
+    "samlibs"
+  ],
+  "author": "themrsami",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/themrsami/samlibs-generate-password.git"
+  },
+  "files": [
+    "index.js",
+    "index.mjs",
+    "index.d.ts",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=12.0.0"
+  }
+}
